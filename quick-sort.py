@@ -34,3 +34,10 @@ def particionar(vetor, inicio, fim):
 
     # Retorna a posição final do pivô
     return i + 1
+
+# Rodando função
+vetor = [8, 3, 1, 7, 0, 10, 2]
+
+quick_sort(vetor, 0, len(vetor) - 1)
+
+print("Vetor ordenado:", vetor)
